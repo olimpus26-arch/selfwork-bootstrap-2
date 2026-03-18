@@ -1,0 +1,73 @@
+/* stile dei fonts */
+
+*{
+    font-family: lato,sans-serif !important;
+    font-weight: 300;
+    font-style: normal;
+    color: white !important;
+}
+
+h1, h2{
+    font-family: audiowide, sans-serif !important;
+}
+
+/* stile navbar */
+
+.navbar{
+    border-bottom: 1px solid black;
+    z-index: 2;
+
+}
+
+/* stile header */
+
+header{
+    background-image: url(./media/header.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+h1{
+    font-size: 7rem;
+    color: silver;
+    text-shadow: 5px 5px 10px black ;
+}
+
+/* stile locandine */
+
+.card-img-top{
+    height: 40vh;
+}
+
+.div-custom{
+    border: solid 1px black;
+}
+
+/* stile carosello */
+
+.carousel{
+    width: 50%;
+
+}
+
+/* stile footer */
+
+footer{
+    background-color: black;
+    color: aliceblue;
+}
+
+ul{
+    list-style-type: none;
+}
+
+
+
+/* sezione media querries */
+@media screen and (max-width: 600px) {
+
+    .carousel{
+        width: 90%;
+    }
+    
+}

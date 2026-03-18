@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <!-- bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+    <!-- link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- sezione Nav -->
+    
+    <!-- <nav class="navbar bg-body-tertiary py-0 nav-ctm">
+        <div class="container-fluid bg-secondary py-2">
+            <a class="navbar-brand"><h2>Film-remake s.p.a.</h2></a>
+            <form class="d-flex" role="join-us">
+                <input class="form-control me-2" type="email" placeholder="e-mail" aria-label="email"/>
+                <input class="form-control me-2" type="password" placeholder="password" aria-label="password"/>
+                <button type="button" class="btn btn-dark btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    join-us
+                </button>
+            </form>
+        </div>
+    </nav> -->
+    
+    <!-- NAV Bootstrap -->
+    
+    <nav class="navbar navbar-expand-lg bg-dark position-sticky w-100 top-0">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">blog cinema</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list my-auto"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">galleria film</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">chi siamo</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="email" placeholder="email" aria-label="Search"/>
+                    <input class="form-control me-2" type="password" placeholder="password" aria-label="Search"/>
+                    <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        iscriviti
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- sezione header -->
+    
+    <main>
+        
+        <header class="container-fluid">
+            <div class="row vh-100 justify-content-center align-items-center">
+                <div class="col-12">
+                    <h1 class="text-center">I più grandi film gia' visti!</h1>
+                </div>
+            </div>
+        </header>
+        
+        <!-- sezione locandine -->
+        
+        <section class="container-fluid bg-secondary">
+            <div class="container bg-dark">
+                <div class="row">
+                    <div class="col-12 col-sm-4 div-custom">
+                        <!-- <a href="https://rottentomatoes.com" target="_blank"> <img src="./media/locandina 1.jpg" class="img-fluid img-custom " alt="immagine hangover"> </a>
+                        <h3 class="text-center text-dark">Una notte da leoni</h3>
+                        <p class="text-center text-dark">Un addio al celibato a Las Vegas con un padre improvvisato, un marito amorevole e un dentista, cosa mai potrà andare storto?</p> -->
+                        
+                        <!-- locandina 1 bootstrap -->
+                        
+                        <div class="card border border-0 bg-dark mx-auto" style="width: 22rem;">
+                            <img src="./media/locandina 1.jpg" class="card-img-top img-fluid" alt="hangover">
+                            <div class="card-body ">
+                                <h5 class="card-title">Una notte da leoni</h5>
+                                <p class="card-text">Un addio al celibato a Las Vegas con un padre improvvisato, un marito amorevole e un dentista, cosa mai potrà andare storto?</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 col-sm-4 div-custom">
+                        <!-- <a href="https://rottentomatoes.com" target="_blank"> <img src="./media/locandina 2.jpg" class="img-fluid img-custom " alt="immagine lord of rings"> </a>
+                        <h3 class="text-center text-dark">il signore degli anelli: <br>la compagnia dell'anello</h3>
+                        <p class="text-center text-dark">dopo una grande guerra del potere, l'anello del potere dell'oscuro signore finisce in una contea di hobbit...</p> -->
+                        
+                        <!-- locandina 2 bootstrap -->
+                        
+                        <div class="card border border-0 bg-dark mx-auto" style="width: 22rem;">
+                            <img src="./media/locandina 2.jpg" class="card-img-top" alt="immagine lord of rings">
+                            <div class="card-body">
+                                <h5 class="card-title">il signore degli anelli: <br>la compagnia dell'anello</h5>
+                                <p class="card-text">dopo una grande guerra del potere, l'anello del potere dell'oscuro signore finisce in una contea di hobbit...</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- <a href="https://rottentomatoes.com" target="_blank"> <img src="./media/locandina 3.jpg" class="img-fluid img-custom " alt="immagine the conjuring 2"> </a>
+                    <h3 class="text-center text-dark">the conjuring 2: il caso enfield</h3>
+                    <p class="text-center text-dark">Uno dei casi più discussi dei coniugi warren che li porta in un secondo e ancor più enigmatico caso amityville. </p> -->
+                    
+                    
+                    <!-- locandina 3 bootstrap -->
+                    
+                    <div class="col-12 col-sm-4 div-custom">
+                        <div class="card border border-0 bg-dark mx-auto" style="width: 22rem;">
+                            <img src="./media/locandina 3.jpg" class="card-img-top" alt="immagine the conjuring 2">
+                            <div class="card-body">
+                                <h5 class="card-title">the conjuring 2: il caso enfield</h5>
+                                <p class="card-text">Uno dei casi più discussi dei coniugi warren che li porta in un secondo e ancor più enigmatico caso amityville.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- sezione carosello -->
+        
+        <section class="container-fluid bg-dark">
+            <div class="container">
+                <h3 class=" py-1 mb-0 text-center">prossimamente nel sito</h3>
+            </div>
+        </section>
+        
+        <section class="d-flex justify-content-center bg-secondary">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./media/carosello 1.jpg" class="d-block w-100 " alt="V per vendetta">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./media/carosello 2.webp" class="d-block w-100 " alt="saw X">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./media/carosello 3.jpg" class="d-block w-100" alt="maial college">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        
+        <!-- sezione accordion -->
+        
+        <section>
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item bg-secondary">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            FAQ 1
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the first item’s accordion body.</div>
+                    </div>
+                </div>
+                <div class="accordion-item bg-secondary">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                            FAQ 2
+                        </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the second item’s accordion body. Let’s imagine this being filled with some actual content.</div>
+                    </div>
+                </div>
+                <div class="accordion-item bg-secondary">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                            FAQ 3
+                        </button>
+                    </h2>
+                    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item’s accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+        
+        
+        
+    </main>
+    
+    <!-- sezione footer -->
+    
+    <footer class="container-fluid">
+        <div class="row">
+            <div class="col-6">
+                <p>P.IVA: 987654345</p>
+                <p>tel.: 323456543455</p>
+            </div>
+            <div class="col-6">
+                <ul class="d-flex justify-content-evenly mt-3">
+                    <li> <i class="bi bi-facebook"></i> </li>
+                    <li> <i class="bi bi-linkedin"></i> </li>
+                    <li> <i class="bi bi-instagram"></i> </li>
+                    <li> <i class="bi bi-youtube"></i> </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    
+    
+    
+    
+    
+    
+    
+    <!-- modal bottone "iscriviti" -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="exampleModalLabel">blog-cinema</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    grazie per averci contattato!
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">chiudi</button>
+                    <button type="button" class="btn btn-outline-primary px-5">vai</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- sezione script -->
+    
+    
+    <!-- bootsrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
